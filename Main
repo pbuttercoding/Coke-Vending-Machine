@@ -1,0 +1,6 @@
+list_of_items = ["Coca-Cola","Sprite","Fanta","Diet Coke","Dr. Pepper","Dasani","Powerade","Coca-Cola Cherry", "Coca-Cola Zero" ] 
+user_choice = int(__builtins__.input("Enter drink number here: ")) 
+if user_choice <= 0 or user_choice > 9:
+  print("Invalid, Try again.")
+else:
+  print(list_of_items[user_choice - 1])
